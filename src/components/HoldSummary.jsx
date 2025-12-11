@@ -33,7 +33,7 @@ export default function HoldSummary({hold, onConfirm, onRefresh}) {
             </div>
 
             <div className="hold-actions">
-                <button onClick={() => onConfirm(hold.id)} disabled={ttl === 0}>
+                <button onClick={() => onConfirm(hold)} disabled={ttl === 0}>
                     Confirm Booking
                 </button>
                 <button onClick={onRefresh} style={{marginLeft: 12}}>

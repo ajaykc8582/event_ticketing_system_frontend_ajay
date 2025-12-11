@@ -1,5 +1,8 @@
 import React, { useEffect, useState } from 'react'
+import api from '../api/api';
 
+
+const EVENT_ID = import.meta.env.VITE_EVENT_ID;
 
 export default function Stats() {
    const [stats, setStats] = useState(null);
