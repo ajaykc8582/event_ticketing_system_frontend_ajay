@@ -10,6 +10,7 @@ export default function HoldSummary({hold, onConfirm, onRefresh}) {
         const calc = () => {
             const now = Date.now();
             const expiry = new Date(hold.expiresAt).getTime();
+            console.log("time", expiry);
             const diff = Math.max(0, Math.floor((expiry - now) / 1000));
             setTtl(diff);
         }
